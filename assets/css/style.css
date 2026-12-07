@@ -96,3 +96,10 @@ footer { border-top: 1px solid var(--rule); text-align: center; color: var(--mut
   .pub { flex-direction: column; gap: .4rem; }
   .pub-side { flex: none; width: 180px; }
 }
+
+/* Dark theme: invert figure thumbnails (hue-rotate keeps colours close to the originals) */
+.pub-img { transition: filter .2s; }
+:root[data-theme="dark"] .pub-img { filter: invert(1) hue-rotate(180deg); box-shadow: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pub-img { filter: invert(1) hue-rotate(180deg); box-shadow: none; }
+}

@@ -8,7 +8,7 @@
 // =====================================================================
 
 // Bump when an image is replaced so browsers fetch the new one.
-const ASSET_VERSION = "20261207d";
+const ASSET_VERSION = "20261207e";
 
 const PUBLICATIONS = [
   // ---------------- 2026 ----------------
