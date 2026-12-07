@@ -4,14 +4,13 @@ function formatAuthors(a) {
   return a.replace(/Heidrich V([*†]*)/g, '<span class="me">Heidrich V</span>$1');
 }
 
-function pubHTML(p) {
+function pubHTML(p, withImage) {
   const url = "https://doi.org/" + p.doi;
+  const side = withImage && p.img
+    ? `<div class="pub-side"><img class="pub-img" src="assets/img/pubs/${p.img}" alt=""></div>` : "";
   return `
     <li class="pub">
-      <div class="pub-side">
-        <div class="pub-venue">${p.venue}</div>
-        ${p.img ? `<img class="pub-img" src="assets/img/pubs/${p.img}" alt="">` : ""}
-      </div>
+      ${side}
       <div class="pub-body">
         <a class="pub-title" href="${url}" target="_blank" rel="noopener">${p.title}</a>
         <div class="pub-authors">${formatAuthors(p.authors)}</div>
@@ -23,14 +22,14 @@ function pubHTML(p) {
 }
 
 function renderSelected(el) {
-  el.innerHTML = PUBLICATIONS.filter(p => p.selected).map(pubHTML).join("");
+  el.innerHTML = PUBLICATIONS.filter(p => p.selected).map(p => pubHTML(p, true)).join("");
 }
 
 function renderAll(el) {
   const years = [...new Set(PUBLICATIONS.map(p => p.year))].sort((a, b) => b - a);
   el.innerHTML = years.map(y => `
     <h2 class="year">${y}</h2>
-    <ol class="pubs">${PUBLICATIONS.filter(p => p.year === y).map(pubHTML).join("")}</ol>
+    <ol class="pubs">${PUBLICATIONS.filter(p => p.year === y).map(p => pubHTML(p, false)).join("")}</ol>
   `).join("");
 }
 
