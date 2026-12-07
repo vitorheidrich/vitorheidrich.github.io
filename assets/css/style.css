@@ -47,7 +47,7 @@ h1.name b { font-weight: 500; }
 .desc { color: var(--muted); margin: .2rem 0 1.8rem; }
 .profile { float: right; width: 240px; margin: 0 0 1rem 2rem; }
 .profile img { width: 100%; border-radius: 6px; display: block; }
-.profile .addr { font-size: .8rem; color: var(--muted); text-align: center; margin-top: .5rem; line-height: 1.4; }
+.profile .addr { font-size: .72rem; color: var(--muted); text-align: center; margin-top: .5rem; line-height: 1.4; }
 .bio p { margin: 0 0 1rem; }
 .clear { clear: both; }
 
