@@ -66,7 +66,11 @@ ol.pubs { list-style: none; padding: 0; margin: 0; }
 .pub { display: flex; gap: 1.2rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); }
 .pub:last-child { border-bottom: 0; }
 .pub-side { flex: 0 0 200px; align-self: flex-start; }
-.pub-img { width: 100%; margin-top: .25rem; border-radius: 3px; border: 1px solid var(--rule); display: block; }
+.pub-img {
+  display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain;
+  background: #fff; padding: 5px; border: 1px solid #d0d4d8; border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
 .pub-title { display: block; font-weight: 500; color: var(--text); line-height: 1.4; }
 .pub-title:hover { color: var(--accent); text-decoration: none; }
 .pub-authors { font-size: .93rem; margin-top: .15rem; }
@@ -90,5 +94,5 @@ footer { border-top: 1px solid var(--rule); text-align: center; color: var(--mut
   h1.name { font-size: 2rem; }
   .profile { float: none; width: 60%; margin: 0 auto 1.5rem; }
   .pub { flex-direction: column; gap: .4rem; }
-  .pub-side { flex: none; width: 160px; }
+  .pub-side { flex: none; width: 180px; }
 }
