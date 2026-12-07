@@ -7,7 +7,7 @@ function formatAuthors(a) {
 function pubHTML(p, withImage) {
   const url = "https://doi.org/" + p.doi;
   const side = withImage && p.img
-    ? `<div class="pub-side"><img class="pub-img" src="assets/img/pubs/${p.img}" alt=""></div>` : "";
+    ? `<div class="pub-side"><img class="pub-img" src="assets/img/pubs/${p.img}?v=${typeof ASSET_VERSION !== "undefined" ? ASSET_VERSION : ""}" alt=""></div>` : "";
   return `
     <li class="pub">
       ${side}

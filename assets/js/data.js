@@ -7,6 +7,9 @@
 // img: "file.jpg"  -> optional thumbnail, put the file in assets/img/pubs/
 // =====================================================================
 
+// Bump when an image is replaced so browsers fetch the new one.
+const ASSET_VERSION = "20261207b";
+
 const PUBLICATIONS = [
   // ---------------- 2026 ----------------
   { year: 2026, selected: true,
