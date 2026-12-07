@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitor Heidrich</title>
+  <meta name="description" content="Vitor Heidrich, computational biologist at the University of Trento studying human microbiome strain acquisition and transmission.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="./"><b>Vitor</b> Heidrich</a>
+      <a class="link active" href="./">about</a>
+      <a class="link" href="publications.html">publications</a>
+      <a class="link" href="assets/Academic_CV_VH.pdf" target="_blank">cv</a>
+      <button class="theme-btn" onclick="toggleTheme()" title="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    </div>
+  </nav>
+
+  <main>
+    <h1 class="name"><b>Vitor</b> Heidrich</h1>
+    <p class="desc">Postdoctoral researcher · <a href="https://www.cibio.unitn.it/" target="_blank">CIBIO</a>, University of Trento</p>
+
+    <div class="profile">
+      <img src="assets/img/prof_pic.jpg" alt="Vitor Heidrich">
+      <div class="addr">CIBIO, University of Trento<br>Via Sommarive 9, 38123 Povo (TN), Italy</div>
+    </div>
+
+    <div class="bio">
+      <p>I am a computational biologist in the <a href="http://segatalab.cibio.unitn.it/" target="_blank">Laboratory of Computational Metagenomics</a> led by Nicola Segata at the University of Trento, Italy. I study how microbial strains are acquired and transmitted across human microbiomes: between people, between body sites, and from environmental sources such as food.</p>
+      <p>To do this, I develop strain-resolved metagenomic methods that track strains across samples, and I apply them to households, nurseries, couples, the oral-gut axis and food. I also lead strain-tracking analyses in fecal microbiota transplantation clinical trials, measuring which donor strains engraft. The broader aim is to understand how human microbiomes are assembled and how this can inform microbiome-based therapies.</p>
+      <p>Before Trento, I did my PhD in Biochemistry at the University of São Paulo, carried out at the Hospital Sírio-Libanês, where I established microbiome research as a new line at the Molecular Oncology Center. I co-supervise three PhD students and serve on the editorial board of <i>Gut Microbiology</i>.</p>
+    </div>
+    <div class="clear"></div>
+
+    <div class="socials">
+      <a href="mailto:vitor.heidrich@unitn.it" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://scholar.google.com/citations?user=csP5-BwAAAAJ" target="_blank" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+      <a href="https://orcid.org/0000-0001-6617-9187" target="_blank" title="ORCID"><i class="ai ai-orcid"></i></a>
+      <a href="https://github.com/vitorheidrich" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://bsky.app/profile/vheidrich.bsky.social" target="_blank" title="Bluesky"><i class="fa-brands fa-bluesky"></i></a>
+      <a href="https://www.linkedin.com/in/vitor-heidrich" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p class="contact-note">vitor.heidrich [at] unitn.it</p>
+
+    <h2 class="section">selected publications</h2>
+    <ol class="pubs" id="selected-pubs"></ol>
+    <p class="legend">* equal contribution · † senior or co-senior author · <a href="publications.html">all <span id="pub-count"></span> publications →</a></p>
+
+    <h2 class="section">software</h2>
+    <ul class="plain">
+      <li><b>StrainPhlAn</b>: strain-level profiling and phylogenetics from metagenomes, part of the bioBakery MetaPhlAn suite. <a href="https://github.com/biobakery/MetaPhlAn" target="_blank">GitHub</a></li>
+      <li><b>SRS</b>: normalization of microbiome data by scaling with ranked subsampling, as an R package and a QIIME 2 plugin. <a href="https://cran.r-project.org/package=SRS" target="_blank">CRAN</a> · <a href="https://github.com/vitorheidrich/SRS" target="_blank">R package</a> · <a href="https://github.com/vitorheidrich/q2-srs" target="_blank">q2-srs</a></li>
+    </ul>
+  </main>
+
+  <footer>© <span id="year"></span> Vitor Heidrich</footer>
+</body>
+</html>

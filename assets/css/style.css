@@ -1,0 +1,96 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2328;
+  --muted: #6a737d;
+  --rule: #e6e6e6;
+  --accent: #0f7b6c;
+  --accent-soft: #e3f2ef;
+  --badge-text: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b1d21; --text: #e6e6e6; --muted: #9aa1a9; --rule: #2e3238;
+    --accent: #3cc3a9; --accent-soft: #1f3a35; --badge-text: #0f1512;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1b1d21; --text: #e6e6e6; --muted: #9aa1a9; --rule: #2e3238;
+  --accent: #3cc3a9; --accent-soft: #1f3a35; --badge-text: #0f1512;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Roboto", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-weight: 300; line-height: 1.65;
+  transition: background .2s, color .2s;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+b, strong { font-weight: 500; }
+
+/* Nav */
+nav { border-bottom: 1px solid var(--rule); position: sticky; top: 0; background: var(--bg); z-index: 5; }
+.nav-inner { max-width: 900px; margin: 0 auto; padding: .7rem 1.25rem; display: flex; align-items: center; gap: 1.4rem; }
+.brand { margin-right: auto; color: var(--text); font-weight: 400; }
+.brand b { font-weight: 500; }
+nav a.link { color: var(--text); font-weight: 400; }
+nav a.link.active { color: var(--accent); }
+.theme-btn { background: none; border: 0; color: var(--text); cursor: pointer; font-size: 1rem; padding: 0; }
+
+main { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+
+/* Header */
+h1.name { font-size: 2.6rem; font-weight: 300; margin: 0; line-height: 1.2; }
+h1.name b { font-weight: 500; }
+.desc { color: var(--muted); margin: .2rem 0 1.8rem; }
+.profile { float: right; width: 240px; margin: 0 0 1rem 2rem; }
+.profile img { width: 100%; border-radius: 6px; display: block; }
+.profile .addr { font-size: .8rem; color: var(--muted); text-align: center; margin-top: .5rem; line-height: 1.4; }
+.bio p { margin: 0 0 1rem; }
+.clear { clear: both; }
+
+.socials { display: flex; flex-wrap: wrap; gap: 1.1rem; justify-content: center; font-size: 1.9rem; margin: 2rem 0 .3rem; }
+.socials a { color: var(--text); }
+.socials a:hover { color: var(--accent); text-decoration: none; }
+.contact-note { text-align: center; color: var(--muted); font-size: .85rem; }
+
+/* Section titles */
+h2.section { font-size: 1.35rem; font-weight: 400; margin: 2.6rem 0 .8rem; }
+h2.section a { color: var(--accent); }
+
+/* Publications */
+ol.pubs { list-style: none; padding: 0; margin: 0; }
+.pub { display: flex; gap: 1.2rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.pub:last-child { border-bottom: 0; }
+.pub-side { flex: 0 0 150px; align-self: flex-start; }
+.pub-img { width: 100%; margin-top: .4rem; border-radius: 3px; border: 1px solid var(--rule); display: block; }
+.pub-venue { background: var(--accent); color: var(--badge-text);
+  font-size: .7rem; font-weight: 500; text-align: center; border-radius: 3px; padding: .25rem .35rem; line-height: 1.3;
+}
+.pub-title { display: block; font-weight: 500; color: var(--text); line-height: 1.4; }
+.pub-title:hover { color: var(--accent); text-decoration: none; }
+.pub-authors { font-size: .93rem; margin-top: .15rem; }
+.me { font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+.pub-meta { font-size: .9rem; color: var(--muted); margin-top: .15rem; }
+.btn {
+  display: inline-block; margin-left: .6rem; font-size: .7rem; font-weight: 400; padding: 0 .45rem;
+  border: 1px solid var(--accent); border-radius: 3px; color: var(--accent); vertical-align: 1px;
+}
+.btn:hover { background: var(--accent); color: var(--badge-text); text-decoration: none; }
+h2.year { font-size: 1.6rem; font-weight: 300; color: var(--muted); text-align: right; border-bottom: 1px solid var(--rule); margin: 2rem 0 .3rem; }
+.legend { color: var(--muted); font-size: .88rem; }
+
+/* Software */
+ul.plain { padding-left: 1.2rem; }
+
+footer { border-top: 1px solid var(--rule); text-align: center; color: var(--muted); font-size: .8rem; padding: 1.2rem; }
+
+@media (max-width: 640px) {
+  html { font-size: 16px; }
+  h1.name { font-size: 2rem; }
+  .profile { float: none; width: 60%; margin: 0 auto 1.5rem; }
+  .pub { flex-direction: column; gap: .4rem; }
+  .pub-side { flex: none; width: 160px; }
+}
