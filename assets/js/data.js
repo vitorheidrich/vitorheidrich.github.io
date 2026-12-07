@@ -126,7 +126,7 @@ const PUBLICATIONS = [
     venue: "Metabolites", doi: "10.3390/metabo12111092" },
   { year: 2022,
     title: "Commensal oral microbiota impacts ulcerative oral mucositis clinical course in allogeneic stem cell transplant recipients",
-    authors: "Bruno J*, Heidrich V*, Knebel FH*, …, Fregnani ER",
+    authors: "Bruno JS*, Heidrich V*, Knebel FH*, …, Fregnani ER",
     venue: "Scientific Reports", doi: "10.1038/s41598-022-21775-3" },
   { year: 2022,
     title: "Are short-read amplicons suitable for the prediction of microbiome functional potential? A critical perspective",
