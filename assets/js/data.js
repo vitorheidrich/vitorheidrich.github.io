@@ -42,7 +42,7 @@ const PUBLICATIONS = [
     venue: "Nature Medicine", doi: "10.1038/s41591-025-04186-5" },
   { year: 2026, selected: true,
     title: "Baby-to-baby strain transmission shapes the developing gut microbiome",
-    authors: "Ricci L*, Heidrich V*, Punčochář M*, Armanini F, …, Segata N",
+    authors: "Ricci L*, Heidrich V*, Punčochář M*, …, Segata N",
     venue: "Nature", doi: "10.1038/s41586-025-09983-z", img: "nature2026.jpg" },
 
   // ---------------- 2025 ----------------
