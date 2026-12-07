@@ -8,7 +8,7 @@
 // =====================================================================
 
 // Bump when an image is replaced so browsers fetch the new one.
-const ASSET_VERSION = "20261207f";
+const ASSET_VERSION = "20261207g";
 
 const PUBLICATIONS = [
   // ---------------- 2026 ----------------
@@ -16,22 +16,14 @@ const PUBLICATIONS = [
     title: "Transmission of lactic acid bacteria: a case study of the human vaginal microbiome",
     authors: "Erreygers I, Pinedo-Bardales M, Dey H, …, Heidrich V†",
     venue: "Current Opinion in Microbiology", doi: "10.1016/j.mib.2026.102845", img: "curropin2026.jpg" },
-  { year: 2026, selected: true,
-    title: "Strain transmission links human microbiomes along the oral-gut axis and across cohabiting individuals",
-    authors: "Heidrich V, Fackelmann G, Ricci L, …, Segata N",
-    venue: "Cell Press Blue", doi: "10.1016/j.cpblue.2026.100034", img: "cpblue2026.jpg" },
-  { year: 2026, selected: true,
-    title: "Fecal microbiota transplantation plus pembrolizumab and axitinib in metastatic renal cell carcinoma: the randomized phase 2 TACITO trial",
-    authors: "Porcari S*, Ciccarese C*, Heidrich V*, …, Ianiro G",
-    venue: "Nature Medicine", doi: "10.1038/s41591-025-04189-2", img: "tacito2026.jpg" },
-  { year: 2026, selected: true,
-    title: "Baby-to-baby strain transmission shapes the developing gut microbiome",
-    authors: "Ricci L*, Heidrich V*, Punčochář M*, Armanini F, …, Segata N",
-    venue: "Nature", doi: "10.1038/s41586-025-09983-z", img: "nature2026.jpg" },
   { year: 2026,
     title: "Synergy between Enterobacteriaceae and diet mediates competition between dominant Bacteroidales in the human gut",
     authors: "Tawk C, El Mouali Y, Huang KD, …, Heidrich V, …, Strowig T",
     venue: "Nature Microbiology", doi: "10.1038/s41564-026-02500-6" },
+  { year: 2026, selected: true,
+    title: "Strain transmission links human microbiomes along the oral-gut axis and across cohabiting individuals",
+    authors: "Heidrich V, Fackelmann G, Ricci L, …, Segata N",
+    venue: "Cell Press Blue", doi: "10.1016/j.cpblue.2026.100034", img: "cpblue2026.jpg" },
   { year: 2026,
     title: "Probiotic formula intervention in infants leads to colonization and competitive strain displacement independent of IgA binding",
     authors: "Merino MV, Weißenberger S, Ermolova A, …, Heidrich V, …, Haller D",
@@ -40,16 +32,20 @@ const PUBLICATIONS = [
     title: "Urinary microbiota diversity and composition in patients with advanced renal cell cancer",
     authors: "Leal F, Morandi-Filho R, Inoue LT, Heidrich V, …, Jardim DLF",
     venue: "BJUI Compass", doi: "10.1002/bco2.70186" },
+  { year: 2026, selected: true,
+    title: "Fecal microbiota transplantation plus pembrolizumab and axitinib in metastatic renal cell carcinoma: the randomized phase 2 TACITO trial",
+    authors: "Porcari S*, Ciccarese C*, Heidrich V*, …, Ianiro G",
+    venue: "Nature Medicine", doi: "10.1038/s41591-025-04189-2", img: "tacito2026.jpg" },
   { year: 2026,
     title: "Fecal microbiota transplantation plus immunotherapy in non-small cell lung cancer and melanoma: the phase 2 FMT-LUMINate trial",
     authors: "Duttagupta S, Messaoudene M, Hunter S, …, Heidrich V, …, Elkrief A",
     venue: "Nature Medicine", doi: "10.1038/s41591-025-04186-5" },
+  { year: 2026, selected: true,
+    title: "Baby-to-baby strain transmission shapes the developing gut microbiome",
+    authors: "Ricci L*, Heidrich V*, Punčochář M*, Armanini F, …, Segata N",
+    venue: "Nature", doi: "10.1038/s41586-025-09983-z", img: "nature2026.jpg" },
 
   // ---------------- 2025 ----------------
-  { year: 2025, selected: true,
-    title: "Human microbiome acquisition and transmission",
-    authors: "Heidrich V, Valles-Colomer M, Segata N",
-    venue: "Nature Reviews Microbiology", doi: "10.1038/s41579-025-01166-x", img: "nrmicro2025.jpg" },
   { year: 2025,
     title: "Dental biofilm serves as an ecological reservoir of acid-producer pathogens in head and neck cancer patients with radiotherapy-related caries",
     authors: "Bruno JS, Heidrich V, Restini FCF, …, Fregnani ER",
@@ -66,6 +62,10 @@ const PUBLICATIONS = [
     title: "Global genetic structure of human gut microbiome species is related to geographic location and host health",
     authors: "Andreu-Sánchez S, Blanco-Míguez A, Wang D, …, Heidrich V, …, Segata N",
     venue: "Cell", doi: "10.1016/j.cell.2025.04.014" },
+  { year: 2025, selected: true,
+    title: "Human microbiome acquisition and transmission",
+    authors: "Heidrich V, Valles-Colomer M, Segata N",
+    venue: "Nature Reviews Microbiology", doi: "10.1038/s41579-025-01166-x", img: "nrmicro2025.jpg" },
   { year: 2025,
     title: "Newly identified species from the dog dental plaque microbiome highlight little overlap with humans",
     authors: "Heidrich V, Fackelmann G, Malesevic M, …, Segata N",

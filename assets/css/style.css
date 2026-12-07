@@ -23,7 +23,7 @@ html { font-size: 17px; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font-family: "Roboto", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-  font-weight: 300; line-height: 1.65;
+  font-weight: 400; line-height: 1.65;
   transition: background .2s, color .2s;
 }
 a { color: var(--accent); text-decoration: none; }
@@ -45,13 +45,14 @@ main { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 h1.name { font-size: 2.6rem; font-weight: 300; margin: 0; line-height: 1.2; }
 h1.name b { font-weight: 500; }
 .desc { color: var(--muted); margin: .2rem 0 1.8rem; }
-.profile { float: right; width: 240px; margin: 0 0 1rem 2rem; }
+.intro { display: grid; grid-template-columns: 1fr 230px; gap: 2.2rem; align-items: start; }
+.profile { width: 230px; }
 .profile img { width: 100%; border-radius: 6px; display: block; }
 .profile .addr { font-size: .72rem; color: var(--muted); text-align: center; margin-top: .5rem; line-height: 1.4; }
 .bio p { margin: 0 0 1rem; }
-.clear { clear: both; }
+.bio p:last-child { margin-bottom: 0; }
 
-.socials { display: flex; flex-wrap: wrap; gap: 1.1rem; justify-content: center; font-size: 1.9rem; margin: 2rem 0 .3rem; }
+.socials { display: flex; flex-wrap: wrap; gap: 1.1rem; justify-content: center; font-size: 1.7rem; margin: 2.2rem 0 .3rem; }
 .socials a { color: var(--text); display: inline-flex; align-items: center; }
 .socials .icon { width: 1em; height: 1em; fill: currentColor; }
 .socials a:hover { color: var(--accent); text-decoration: none; }
@@ -92,9 +93,10 @@ footer { border-top: 1px solid var(--rule); text-align: center; color: var(--mut
 @media (max-width: 640px) {
   html { font-size: 16px; }
   h1.name { font-size: 2rem; }
-  .profile { float: none; width: 60%; margin: 0 auto 1.5rem; }
+  .intro { grid-template-columns: 1fr; gap: 1.2rem; }
+  .profile { order: -1; width: 60%; margin: 0 auto; }
   .pub { flex-direction: column; gap: .4rem; }
-  .pub-side { flex: none; width: 180px; }
+  .pub-side { flex: none; width: 100%; max-width: 360px; }
 }
 
 /* Dark theme: invert figure thumbnails (hue-rotate keeps colours close to the originals) */

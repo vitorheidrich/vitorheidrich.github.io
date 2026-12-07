@@ -14,7 +14,7 @@ function pubHTML(p, withImage) {
       <div class="pub-body">
         <a class="pub-title" href="${url}" target="_blank" rel="noopener">${p.title}</a>
         <div class="pub-authors">${formatAuthors(p.authors)}</div>
-        <div class="pub-meta"><em>${p.venue}</em>, ${p.year}</div>
+        <div class="pub-meta"><em>${p.venue}</em>${withImage ? ", " + p.year : ""}</div>
       </div>
     </li>`;
 }
